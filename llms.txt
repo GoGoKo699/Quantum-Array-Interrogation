@@ -1,0 +1,13 @@
+# Reading a quantum array through unknown routing phases
+
+How many queries recover every bit when separate row and column addressing imprint unknown phases? A forward XOR oracle with unknown static row and column phases admits exact minimax array readout via balanced visit counts, with Gumbel success across a sharp window above half the array size.
+
+Use README.md for the headline and qualifications. Follow the argument in this order.
+
+- science/model.md — One array, two routing registers. Set the success criterion and see why counting addresses separately overcharges the phases.
+- science/counts.md — Optimal readout by balancing visits. Derive the exact formula, construct the query and compare static with changing phases.
+- science/window.md — The readout window. Resolve the joint extreme of row and column loads, including their dependence.
+
+- learning/README.md and learning/MILESTONES.md — prerequisite translation, worked example and dependencies.
+- references/README.md and references/bibliography.json — source attribution and comparison limits.
+- verification/README.md and verification/check.py — reproducible finite diagnostics. Refer to the scientific proofs for general claims.

@@ -1,0 +1,32 @@
+[
+  {
+    "authors": "Andrew M. Childs",
+    "title": "Lecture Notes on Quantum Algorithms, 17 April 2025",
+    "url": "https://www.cs.umd.edu/~amchilds/qa/qa.pdf",
+    "relation": "Sections 1.4 and 4.1 supply reversible computation and the abelian Fourier transform."
+  },
+  {
+    "authors": "Wim van Dam",
+    "title": "Quantum Oracle Interrogation: Getting all information for almost half the price",
+    "url": "https://arxiv.org/abs/quant-ph/9805006",
+    "relation": "The starting point for clean whole-string recovery. Static routing phases replace the weight ball by a doubly constrained family."
+  },
+  {
+    "authors": "Mark Zhandry",
+    "title": "Quantum Oracle Classification - The Case of Group Structure",
+    "url": "https://arxiv.org/abs/1510.08352",
+    "relation": "Group-structured oracle classification reduces to character counting. For finite roots of unity with order above T the phase counts cannot wrap."
+  },
+  {
+    "authors": "Daniel Copeland and Jamie Pommersheim",
+    "title": "Quantum query complexity of symmetric oracle problems",
+    "url": "https://arxiv.org/abs/1812.09428",
+    "relation": "The group representation framework motivates the sector bound. Here we give its direct continuous-phase proof, solve the margin optimization, then derive its sharp readout window."
+  },
+  {
+    "authors": "Fanhao Shen et al.",
+    "title": "Experimental realization of the bucket-brigade quantum random access memory",
+    "url": "https://arxiv.org/abs/2506.16682",
+    "relation": "Physical motivation for a coherently addressed memory. The additive phase law and forward interrogation benchmark are separate theoretical assumptions."
+  }
+]
