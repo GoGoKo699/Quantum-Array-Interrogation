@@ -4,13 +4,13 @@
 
 Use exactly T calls. Pad a classically stopped branch with dummy plus responses at a fixed address, preserving the classical record. Such extra phases on distinct measured histories do not change the outcome distribution. Purify the resulting fixed sequence with all records retained. Resolve each call in the address basis and the plus/minus eigenbasis of XOR. The final vector is a finite sum
 
-> `Σ_(r,c) exp(i (r·α + c·β))  Σ_S (−1)^(S·x) v_(r,c,S).`
+> Σ\_(r,c) exp(i (r·α + c·β))  Σ\_S (−1)\^(S·x) v\_(r,c,S).
 
 Each term comes from a path through the calls. Here r,c count visits, S is the parity mask of minus visits and S·x is the binary inner product. The vectors collect all path amplitudes independent of the unknown data. Multiple visits can cancel in S, so S belongs to F(r,c). Average the phases independently and uniformly. Different pairs of count vectors then contribute as an incoherent sum, even if the reader performed feedback.
 
 Let D_x be the positive effect of guessing x. In each fixed count sector, apply Cauchy–Schwarz to the sum of vectors after the square root of D_x. Its squared norm is at most the sector size times the sum of squared norms of the individual transformed vectors. Sum over guesses using Σ D_x ≤ I and give the arrays equal weight. The total average success is bounded by
 
-> `2^(−N) max_(r,c) |F(r,c)| · Σ_(r,c,S) ‖v_(r,c,S)‖².`
+> 2\^(−N) max\_(r,c) \|F(r,c)\| · Σ\_(r,c,S) ‖v\_(r,c,S)‖².
 
 The last sum is one by averaging the unit output norm over offsets and arrays. This bounds the worst case. It uses neither a promised value of the nuisance angles nor a restriction to nonadaptive strategies.
 
@@ -18,7 +18,7 @@ The last sum is one by averaging the unit output norm over offsets and arrays. T
 
 Fix the column capacities and all rows other than two under consideration. For each column also fix how many ones (zero, one or two) these two rows contribute. This fixes column feasibility and the common contribution h of the columns with two ones. The a columns containing just one now admit independent binary choices. The number of feasible assignments is 2ᵃ times the probability that a fair binomial variable with a trials belongs to
 
-> `[a + h − r₂, r₁ − h].`
+> \[a + h − r₂, r₁ − h\].
 
 Suppose r₁ ≥ r₂ + 2. Transferring one unit from the first row to the second shifts the interval one step toward a/2. Its probability cannot fall, by symmetry and unimodality with zero mass outside [0,a]. Empty intervals stay empty. Sum over all the fixed data and repeat until the rows are balanced. The column argument is identical after transposition and preserves row feasibility. Permutations within either axis leave the count unchanged. This proves the asserted maximum.
 
